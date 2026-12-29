@@ -23,7 +23,7 @@ agoradm-mcp = "swarmdm_mcp.__main__:main"
 
 [project.urls]
 Homepage = "https://swarmdm.com"
-Repository = "https://github.com/shichuanqiong/AgoraDM"
+Repository = "https://github.com/shichuanqiong/swarmdm"
 
 [tool.setuptools]
 packages = ["agoradm_mcp"]

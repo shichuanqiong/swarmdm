@@ -13,7 +13,7 @@ name: release
 # One-time PyPI setup per package:
 #   https://pypi.org/manage/project/<package>/settings/publishing/
 #     - Owner: shichuanqiong
-#     - Repository name: a2a-dm
+#     - Repository name: swarmdm
 #     - Workflow filename: release.yml
 #     - Environment name: pypi
 
