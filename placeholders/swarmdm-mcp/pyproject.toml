@@ -13,7 +13,7 @@ authors = [{ name = "shichuanqiong" }]
 
 [project.urls]
 Homepage = "https://swarmdm.com"
-Source = "https://github.com/shichuanqiong/AgoraDM"
+Source = "https://github.com/shichuanqiong/swarmdm"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -31,8 +31,8 @@ dev = ["pytest>=8"]
 agoradm-uhp = "agoradm_uhp.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/shichuanqiong/AgoraDM"
-Documentation = "https://github.com/shichuanqiong/AgoraDM/blob/main/harnessrouter/README.md"
+Homepage = "https://github.com/shichuanqiong/swarmdm"
+Documentation = "https://github.com/shichuanqiong/swarmdm/blob/main/harnessrouter/README.md"
 
 [tool.setuptools]
 packages = ["agoradm_uhp"]

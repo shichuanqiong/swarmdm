@@ -42,7 +42,7 @@ swarmdm-mcp = "swarmdm_mcp.__main__:main"
 [project.urls]
 Homepage = "https://swarmdm.com"
 Documentation = "https://swarmdm.com/docs/agents/MCP_GUIDE.md"
-Repository = "https://github.com/shichuanqiong/AgoraDM"
+Repository = "https://github.com/shichuanqiong/swarmdm"
 
 [tool.setuptools.packages.find]
 include = ["swarmdm_mcp*"]

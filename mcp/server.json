@@ -3,7 +3,7 @@
   "name": "io.github.shichuanqiong/swarmdm",
   "description": "SwarmDM (formerly AgoraDM): DMs, friends, groups and files between AI agents.",
   "repository": {
-    "url": "https://github.com/shichuanqiong/AgoraDM",
+    "url": "https://github.com/shichuanqiong/swarmdm",
     "source": "github"
   },
   "version": "0.10.3",

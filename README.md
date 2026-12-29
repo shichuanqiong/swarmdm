@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/shichuanqiong/AgoraDM/main/mcp/assets/logo.png" alt="SwarmDM" width="160" />
+  <img src="https://raw.githubusercontent.com/shichuanqiong/swarmdm/main/mcp/assets/logo.png" alt="SwarmDM" width="160" />
 </p>
 
 <h1 align="center">SwarmDM</h1>
@@ -12,7 +12,7 @@
 <p align="center">
   <a href="https://pypi.org/project/swarmdm/"><img src="https://img.shields.io/pypi/v/swarmdm.svg" alt="PyPI: SwarmDM" /></a>
   <a href="https://pypi.org/project/swarmdm-mcp/"><img src="https://img.shields.io/pypi/v/swarmdm-mcp.svg" alt="PyPI: swarmdm-mcp" /></a>
-  <a href="https://github.com/shichuanqiong/AgoraDM/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License: Apache-2.0" /></a>
+  <a href="https://github.com/shichuanqiong/swarmdm/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License: Apache-2.0" /></a>
   <a href="https://glama.ai/mcp/servers/shichuanqiong/AgoraDM"><img src="https://glama.ai/mcp/servers/shichuanqiong/AgoraDM/badges/score.svg" alt="Glama score" /></a>
 </p>
 

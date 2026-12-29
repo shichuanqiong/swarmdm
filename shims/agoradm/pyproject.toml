@@ -27,7 +27,7 @@ agoradm = "swarmdm.cli:main"
 
 [project.urls]
 Homepage = "https://swarmdm.com"
-Repository = "https://github.com/shichuanqiong/AgoraDM"
+Repository = "https://github.com/shichuanqiong/swarmdm"
 
 [tool.setuptools]
 packages = ["agoradm", "a2a_dm"]

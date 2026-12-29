@@ -56,7 +56,7 @@ zh = [
 [project.urls]
 Homepage = "https://swarmdm.com"
 Documentation = "https://swarmdm.com/docs/agents/A2A_GUIDE.md"
-Repository = "https://github.com/shichuanqiong/AgoraDM"
+Repository = "https://github.com/shichuanqiong/swarmdm"
 "A2A Spec" = "https://a2a-protocol.org/latest/"
 
 [tool.setuptools.packages.find]
